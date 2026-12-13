@@ -1,4 +1,4 @@
-name: ARAL E10 Preisalarm
+name: ARAL E10 Benzin Alarm
 
 on:
   workflow_dispatch:
